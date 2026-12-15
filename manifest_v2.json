@@ -1,0 +1,77 @@
+{
+  "item": {
+    "id": "com.shatangju.gullregatta",
+    "restype": "quick_app",
+    "name": "帆影竞渡",
+    "description": "游戏免费。首次游玩需从网盘下载同名安卓同步器，在手机上解锁一次，之后即可离线游玩。作者可能从同步器下载中获得网盘佣金，用于持续维护和更新游戏。\n\n冲过终点，把手环交给朋友。蓝帆船会重演你刚才的每一次转舵和加速。他能追上你吗？\n\n《帆影竞渡》是一款实时帆船竞速游戏。按住左、右打舵，松手回正。从两座浮标正中穿过，攒一次满帆加速。直道大胆冲，急转弯会收帆。冲线后，每段表现会排成一串彩旗，记住失手的位置，再追一次自己的纪录。\n\n风暴里，十一只救生圈在漂移，船上只有三根绳。靠近时是转舵迎上去，还是花一根绳，留出空间绕开暗礁？还有每日航线、四艘帆船和双人追帆。把存档备份到手机，可以拖动时间轴，回看自己的最佳一局。老玩家在「旧航图」里可以接着玩原来的回合模式。\n\n首次解锁\n1. 断开其他管理工具与设备的连接，让小米运动健康在后台保持连接。\n2. 打开腕上游戏和手机同步器，允许通信权限。若未弹出授权窗口，点「申请权限」。\n3. 在同步器中点「解锁游戏」，等腕上出现游戏菜单。",
+    "preview": [
+      "media/0.png",
+      "media/1.png",
+      "media/2.png",
+      "media/3.png",
+      "media/4.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/封面.png",
+    "author": [
+      {
+        "name": "17609",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.1.0",
+      "file_name": "downloads/帆影竞渡-RedmiWatch5-eSIM-6-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmrw5xring": {
+      "version": "1.1.0",
+      "file_name": "downloads/帆影竞渡-RedmiWatch5-eSIM-6-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmrw6": {
+      "version": "1.1.0",
+      "file_name": "downloads/帆影竞渡-RedmiWatch5-eSIM-6-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmb10": {
+      "version": "1.1.0",
+      "file_name": "downloads/帆影竞渡-手环9-10-11-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmb10nfc": {
+      "version": "1.1.0",
+      "file_name": "downloads/帆影竞渡-手环9-10-11-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmb10p": {
+      "version": "1.1.0",
+      "file_name": "downloads/帆影竞渡-手环9Pro-10Pro-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmb11": {
+      "version": "1.1.0",
+      "file_name": "downloads/帆影竞渡-手环9-10-11-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmb11nfc": {
+      "version": "1.1.0",
+      "file_name": "downloads/帆影竞渡-手环9-10-11-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmb9": {
+      "version": "1.1.0",
+      "file_name": "downloads/帆影竞渡-手环9-10-11-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmb9p": {
+      "version": "1.1.0",
+      "file_name": "downloads/帆影竞渡-手环9Pro-10Pro-1.1.0.rpk",
+      "versionCode": 2
+    }
+  },
+  "ext": {}
+}
